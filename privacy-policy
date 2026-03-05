@@ -1,0 +1,638 @@
+================================================================================
+                         PRIVACY POLICY - TUITION MASTER
+================================================================================
+
+Effective Date: March 4, 2026
+Last Updated: March 4, 2026
+
+================================================================================
+1. INTRODUCTION
+================================================================================
+
+Welcome to Tuition Master ("App," "we," "us," or "our"). This Privacy Policy
+explains how we collect, use, disclose, and safeguard your information when you
+use our mobile application and website.
+
+Application Name: Tuition Master
+Developer: Tuition Master Team
+Contact Email: support@tuitionmaster.app
+
+Please read this Privacy Policy carefully. If you do not agree with our
+policies and practices, please do not use our App.
+
+================================================================================
+2. INFORMATION WE COLLECT
+================================================================================
+
+2.1 INFORMATION YOU PROVIDE DIRECTLY
+
+Account Information:
+- Full Name
+- Email Address
+- Phone Number (for WhatsApp notifications)
+- Date of Birth (optional)
+- Class/Grade Information (for students)
+- Batch/Cohort Information (for students)
+- Password (encrypted)
+
+Education-Related Information:
+- Attendance Records
+- Fees/Payment Information
+- Tuition Schedules and Dates
+- Academic Marks and Reports (if shared)
+- Assignment and Homework Details
+- Notification Preferences
+
+Communication Data:
+- Messages sent through the app (text and images)
+- Notifications and announcements
+- Email communications
+- WhatsApp communication preferences
+
+File and Document Data:
+- Documents uploaded (PDFs, images, videos)
+- Study Materials
+- Course Materials
+- Profile Pictures
+
+2.2 INFORMATION COLLECTED AUTOMATICALLY
+
+Device Information:
+- Device type and model
+- Operating System version
+- Unique Device Identifier (UDID)
+- Phone State Information
+- Battery Status
+- Device Memory Information
+
+Network Information:
+- IP Address
+- WiFi Connection Status
+- Mobile Network Status
+- Internet Connectivity Status
+
+App Usage Information:
+- Session Duration
+- Pages/Features Accessed
+- Time Spent on Each Page
+- User Actions and Interactions
+- Crashes and Error Reports
+- Video/Audio Playback Data
+
+Location-Related Data:
+- Network-based location (not GPS)
+- Connection information
+
+2.3 INFORMATION FROM THIRD PARTIES
+
+- Firebase Services: Authentication, analytics, and storage data
+- OneSignal: Push notification data
+- Google Services: Sign-in and API data
+- MongoDB: User profile data backup
+
+================================================================================
+3. HOW WE USE YOUR INFORMATION
+================================================================================
+
+3.1 PRIMARY USES
+
+Service Delivery:
+- Creating and managing user accounts
+- Providing tuition management features
+- Storing and displaying educational materials
+- Displaying attendance records
+- Managing fee/payment information
+- Scheduling and managing tuition dates
+
+Communication:
+- Sending in-app notifications
+- Email communications (fees, announcements, updates)
+- WhatsApp notifications (if enabled)
+- Push notifications via OneSignal
+- Admin-to-student messages
+
+Authentication & Security:
+- Verifying user identity
+- Securing user accounts
+- Preventing fraud and unauthorized access
+- Enforcing terms of service
+
+Analytics & Improvement:
+- Understanding app usage patterns
+- Improving app features and performance
+- Analyzing user behavior
+- Crash reporting and debugging
+- Firebase analytics
+- Session tracking
+
+Admin Management:
+- Admin can manage student profiles
+- Track student presence and attendance
+- Monitor academic progress
+- Send notifications and announcements
+- Manage educational materials
+
+3.2 SECONDARY USES
+
+- Legal compliance
+- Dispute resolution
+- Enforcing agreements
+- Protecting rights and safety
+- Advertising (Google AdMob ads)
+
+================================================================================
+4. AD AND MONETIZATION PRACTICES
+================================================================================
+
+4.1 GOOGLE ADMOB ADVERTISING
+
+What We Display:
+- Banner Advertisements
+- Interstitial Advertisements
+- Rewarded Video Advertisements
+- Native Advertisements
+- App Open Advertisements
+
+Ad Unit Management:
+- Ad unit IDs are managed through Firebase Firestore
+- Different ads can be shown on different pages
+- Multiple ad networks may be used for ad delivery
+- Ads can be updated without app updates
+
+Data Used for Ads:
+- Your non-personally identifiable information
+- Device identifiers (for ad targeting)
+- Device category and capabilities
+- Approximate location (network-based)
+- App usage information
+- Your interests and preferences
+
+Ad Targeting:
+- Ads are targeted based on user demographics
+- Age group (estimated)
+- Device type and OS
+- App category preferences
+- General interest categories
+
+User Data & Ad Networks:
+- Google may collect data for ad personalization
+- Other ad networks may collect data
+- We do not sell personal data
+- Ad networks have their own privacy policies
+
+4.2 AD FREQUENCY & PLACEMENT
+
+Ad Placements:
+- Home Page: Banner and native ads (optional)
+- Attendance Page: Reward ads (earn points to access)
+- File Viewing: Interstitial ads between page transitions
+- Various Pages: App open ads, banner ads
+
+Opting Out:
+- You can disable ads through premium features (if available)
+- Clear app cache to reset ad tracking
+- Adjust your Google Ad Settings: https://adssettings.google.com
+
+4.3 PRIVACY WITH ADS
+
+- We do not provide personal information to ad networks
+- Ad networks use their own tracking
+- You can review Google's privacy policy: https://policies.google.com/privacy
+- To opt out of personalized ads: https://adssettings.google.com
+
+================================================================================
+5. DATA STORAGE AND SECURITY
+================================================================================
+
+5.1 DATA STORAGE LOCATIONS
+
+Primary Database:
+- Firebase Firestore (Google Cloud)
+- Encrypted at rest and in transit
+- Geographically distributed across Google data centers
+
+Backup Database:
+- MongoDB Atlas (Cloud-based)
+- Backup user data for redundancy
+- Encrypted data transmission
+
+File Storage:
+- Firebase Cloud Storage
+- Encrypted file storage
+- HTTPS secure transmission
+
+Local Storage:
+- Cached data on device (SharedPreferences)
+- Session information locally stored
+- Ad unit IDs cached for offline access
+
+5.2 SECURITY MEASURES
+
+Encryption:
+- Data in transit: TLS/SSL encryption
+- Data at rest: Firebase encryption
+- Password: Firebase hashed and salted
+
+Access Control:
+- Role-based access (Admin, Student)
+- Authentication via Firebase Auth
+- Session-based access tokens
+- Automatic session timeout
+
+Monitoring:
+- Firebase Security Rules
+- Access logging
+- Anomaly detection
+- Regular security audits
+
+Limitations:
+- No 100% guaranteed security
+- User responsible for account security
+- Regular password updates recommended
+
+5.3 DATA RETENTION
+
+Automatic Deletion:
+- Account deleted: User can request deletion
+- Unused accounts: Kept unless deleted by user
+- Messages: Deleted per app policy
+- Attendance data: Kept for academic records
+
+Retention Periods:
+- User account data: Until account deletion
+- Attendance records: For academic year + 1 year
+- Fee information: For financial records
+- Messages: 30 days default (admin controlled)
+- Analytics data: 14 months (Firebase default)
+
+================================================================================
+6. DATA SHARING AND DISCLOSURE
+================================================================================
+
+6.1 WHO WE SHARE DATA WITH
+
+Within App Ecosystem:
+- Admins: Can view student profiles, attendance, fees, messages
+- Students: Can see own data and admin communications
+- Other Students: Cannot see each other's data
+
+Third-Party Services:
+- Firebase (Google): Account data, analytics, storage
+- MongoDB: Backup user data
+- OneSignal: Push notification user IDs
+- Google Mobile Ads: Ad network (non-personal data)
+- Email Service: Email for notifications
+- WhatsApp: Messages sent via WhatsApp (phone number only)
+
+Required by Law:
+- Law enforcement requests
+- Court orders
+- Legal obligations
+- Protection of rights and safety
+
+No Commercial Sales:
+- We do NOT sell personal information
+- We do NOT share data with third parties for marketing
+- We do NOT sell contact information
+- Data sharing is limited to service providers only
+
+6.2 THIRD-PARTY SERVICES
+
+Firebase Services:
+- Privacy Policy: https://firebase.google.com/support/privacy
+- Data Processing Agreement in effect
+- GDPR compliant
+
+OneSignal (Push Notifications):
+- Privacy Policy: https://onesignal.com/privacy_policy
+- User ID shared for notifications
+- Analytics shared
+
+Google Analytics:
+- Privacy Policy: https://policies.google.com/privacy
+- Non-personal usage data
+- Session information
+
+MongoDB (Data Backup):
+- Data encrypted in transit and at rest
+- Backup redundancy
+- Same privacy standards as Firebase
+
+================================================================================
+7. USER RIGHTS AND CHOICES
+================================================================================
+
+7.1 YOUR PRIVACY RIGHTS
+
+Access:
+- You can request a copy of your data
+- View your profile information anytime
+- Download your attendance and fee records
+
+Correction:
+- Update your profile information
+- Correct any inaccurate data
+- Change notification preferences
+
+Deletion:
+- Request account deletion anytime
+- Associated data will be deleted
+- May take up to 30 days to process
+- Some data retained for legal purposes
+
+Opt-Out Options:
+- Email notifications: Control in settings
+- WhatsApp notifications: Control in settings
+- Push notifications: Disable in device settings
+- Ads personalization: Disable in Google Ad Settings
+- Analytics: Opt-out through Firebase settings
+
+7.2 CONTROL OVER YOUR DATA
+
+Notification Settings:
+- Email notifications: Enable/Disable
+- WhatsApp notifications: Enable/Disable
+- Message notifications: Enable/Disable
+- SMS notifications: Enable/Disable
+
+Privacy Settings:
+- Profile visibility: Student controlled
+- Message visibility: Student controlled
+- Data sharing preferences: Managed by app
+
+Device Level:
+- Camera permission: Grant/Deny
+- File access permission: Grant/Deny
+- Location permission: Grant/Deny (not used)
+- Contacts permission: Grant/Deny (not used)
+
+================================================================================
+8. CHILDREN'S PRIVACY
+================================================================================
+
+8.1 PARENTAL INVOLVEMENT
+
+Age Group:
+- App designed for students age 10 and above
+- Students under 13 should use parent/guardian supervision
+
+Parental Controls:
+- Admins (typically parents) manage student accounts
+- Parents can monitor child's activity
+- Parents control notification settings
+- Parents can review communications
+
+Parental Consent:
+- School or parents should create accounts
+- Guardians should review privacy policies
+- Parental control recommended for children under 13
+
+Data Collection:
+- Minimal data for young students
+- Educational data only
+- No marketing to children
+- No inappropriate ads
+
+================================================================================
+9. DATA PROCESSING AND COMPLIANCE
+================================================================================
+
+9.1 LEGAL BASIS FOR PROCESSING
+
+Consent:
+- Creating user accounts (explicit consent)
+- Processing educational information (consent)
+- Sending communications (preference based)
+
+Legitimate Interest:
+- Service improvement
+- Security and fraud prevention
+- Analytics and reporting
+- Legal compliance
+
+Contractual Necessity:
+- Tuition management services
+- Account creation and maintenance
+- Payment tracking
+- Access to educational materials
+
+Legal Obligation:
+- Age verification for children
+- Fraud prevention
+- Law enforcement compliance
+- Academic record retention
+
+9.2 INTERNATIONAL DATA TRANSFER
+
+Firebase (Google Cloud):
+- Data stored globally across Google data centers
+- Safe transfer mechanisms in place
+- GDPR and CCPA compliant
+- Privacy Shield compliant (where applicable)
+
+MongoDB:
+- Cloud-based servers
+- Data encryption in transit
+- Secure transfer protocols
+- International compliance
+
+================================================================================
+10. GDPR AND CCPA COMPLIANCE
+================================================================================
+
+10.1 GDPR COMPLIANCE (EU USERS)
+
+If you are in the EU, you have additional rights:
+
+Right to Access:
+- Request copy of your data
+- Know what data is collected
+- Understand data usage
+
+Right to Rectification:
+- Correct inaccurate data
+- Update outdated information
+
+Right to Erasure ("Right to be Forgotten"):
+- Request deletion of data
+- Delete account and associated data
+- Legal exceptions may apply
+
+Right to Data Portability:
+- Receive data in structured format
+- Transfer to another service
+- Export your information
+
+Right to Restrict Processing:
+- Limit how data is used
+- Prevent certain processing
+- Temporary restrictions
+
+Right to Object:
+- Opt-out of processing
+- Refuse marketing communications
+- Object to automated decision-making
+
+Automated Decision-Making:
+- No automated decisions affecting rights
+- No profiling impacting legal rights
+- Human review available if needed
+
+Data Protection Officer:
+- For GDPR concerns: support@tuitionmaster.app
+- Request assistance: privacy@tuitionmaster.app
+
+10.2 CCPA COMPLIANCE (CALIFORNIA USERS)
+
+If you are in California, you have rights under CCPA:
+
+Right to Know:
+- What personal information is collected
+- How it's used
+- Who it's shared with
+
+Right to Delete:
+- Request deletion of personal information
+- Opt-out of data collection
+- Delete account data
+
+Right to Opt-Out:
+- Opt-out of "sale" of personal data
+- We do not sell data, but you can opt-out
+- Disable marketing communications
+
+Right to Non-Discrimination:
+- No discrimination for exercising rights
+- Equal service and prices
+- Same features available
+
+Authorized Agent:
+- Submit requests through authorized agent
+- Provide written authorization
+- Verification required
+
+================================================================================
+11. CONTACT US
+================================================================================
+
+11.1 PRIVACY CONCERNS
+
+Email:
+- General inquiries: support@tuitionmaster.app
+- Privacy concerns: privacy@tuitionmaster.app
+- Data requests: datarequest@tuitionmaster.app
+
+Mailing Address:
+Tuition Master
+Privacy Team
+[Your Company Address]
+Bangladesh
+
+Response Time:
+- Respond within 30 days
+- Complex requests: up to 60 days
+- Verification required for personal requests
+
+11.2 COMPLAINT PROCESS
+
+1. Contact us with specific concern
+2. We'll investigate and respond
+3. Escalate if not satisfied
+4. Regulatory authority complaint available
+
+Regulatory Authority:
+- EU: National Data Protection Authority
+- California: California Attorney General
+- Bangladesh: Data Protection Authority (when available)
+
+================================================================================
+12. POLICY UPDATES
+================================================================================
+
+12.1 CHANGES TO THIS POLICY
+
+Update Frequency:
+- May update occasionally
+- Major changes: 30-day notice via email
+- Minor changes: effective immediately
+
+How We Notify:
+- Email notification for major changes
+- In-app notification
+- Policy version update
+- Effective date clearly marked
+
+Your Acceptance:
+- Continued use = acceptance
+- Can review policy anytime
+- Update privacy settings anytime
+- Uninstall if disagree with changes
+
+================================================================================
+13. ADDITIONAL INFORMATION
+================================================================================
+
+13.1 SENSITIVE INFORMATION
+
+What We Don't Collect:
+- Biometric data (fingerprint, face)
+- Health information
+- Genetic information
+- Social security numbers
+- Financial account numbers (card numbers)
+- Sexual orientation
+- Political affiliations
+- Religious beliefs
+- Ethnic origin
+
+13.2 THIRD-PARTY LINKS
+
+External Links:
+- App may contain links to external websites
+- We're not responsible for third-party privacy
+- Review their privacy policies separately
+- Third-party sites have their own terms
+
+13.3 SECURITY INCIDENTS
+
+Data Breach Response:
+- Notify affected users within 30 days
+- Notify authorities if required
+- Provide guidance on protective measures
+- Investigation and remediation
+
+Reporting Breaches:
+- Contact: security@tuitionmaster.app
+- Include details of suspected breach
+- Provide proof if available
+
+================================================================================
+14. GLOSSARY
+================================================================================
+
+Personal Data - Any information identifying you
+Processing - Any operation on data (collect, store, use, delete)
+Data Controller - Organization deciding how data is processed
+Data Processor - Organization processing data on behalf of controller
+Legitimate Interest - Valid reason for processing without consent
+Data Subject - The person the data is about (you)
+Consent - Your agreement to data processing
+GDPR - General Data Protection Regulation (EU law)
+CCPA - California Consumer Privacy Act
+
+================================================================================
+15. ACKNOWLEDGMENT
+================================================================================
+
+By using Tuition Master, you acknowledge that you have read this Privacy
+Policy and agree to our data practices.
+
+Last Updated: March 4, 2026
+Version: 1.0
+
+================================================================================
+© 2026 Tuition Master. All rights reserved.
+
+For questions, contact: support@tuitionmaster.app
+================================================================================
+
